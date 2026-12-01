@@ -38,9 +38,22 @@ fbq('trackCustom', 'Lead_BreakthroughMasterclass');
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=319959408553114&amp;ev=PageView&amp;noscript=1"></noscript>
 <!-- End Facebook Pixel Code -->
 <!-- Start of Async ProveSource Code --><script>!function(o,i){window.provesrc&&window.console&&console.error&&console.error("ProveSource is included twice in this page."),window.provesrc={dq:[],display:function(){this.dq.push(arguments)}},o._provesrcAsyncInit=function(){window.provesrc.init({apiKey:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2NvdW50SWQiOiI2MGI4NTM0MWQ4OTVkMTIzZjVmM2U0Y2YiLCJpYXQiOjE2MjI2OTI2NzN9.sozEYbrclBUL8VO0kDis6hM0NjvIcLwbZUJ1vPwUrwU",v:"0.0.4"})};var r=i.createElement("script");r.type="text/javascript",r.async=!0,r["ch"+"ar"+"set"]="UTF-8",r.src="https://cdn.provesrc.com/provesrc.js";var e=i.getElementsByTagName("script")[0];e.parentNode.insertBefore(r,e)}(window,document);</script><!-- End of Async ProveSource Code -->
+<script>
+window.BT_END=new Date('2026-12-09T12:00:00+10:00').getTime();
+if(Date.now()>=window.BT_END){document.documentElement.className+=' bt-closed';}
+</script>
+<style>#bt-closed{display:none}html.bt-closed #bt-page{display:none}html.bt-closed #bt-closed{display:flex}</style>
 </head>
 <body>
-<div style="font-family: Inter, sans-serif; color: #720505; background: #F8F7F4; width: 100%; overflow-x: hidden">
+<div id="bt-closed" style="min-height: 100vh; background: #720505; color: #F8F7F4; font-family: Inter, sans-serif; align-items: center; justify-content: center; padding: 48px 24px; text-align: center">
+<div style="max-width: 640px; display: flex; flex-direction: column; gap: 20px; align-items: center">
+<p style="margin: 0; background: #E4EB4E; color: #720505; padding: 4px 10px; font-family: Archivo, sans-serif; font-stretch: 125%; font-weight: 800; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase">Registrations are closed</p>
+<h1 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(48px, 8vw, 88px); line-height: 0.95">The 2027 Breakthrough Year has kicked off.</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Doors to this one are shut. If you missed it, keep an eye on your inbox and Instagram for what's coming next.</p>
+<p style="margin: 8px 0 0; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 36px">Anita x</p>
+</div>
+</div>
+<div id="bt-page" style="font-family: Inter, sans-serif; color: #720505; background: #F8F7F4; width: 100%; overflow-x: hidden">
 
 <!-- TOP MARQUEE -->
 <div style="background: #720505; overflow: hidden; padding: 10px 0" aria-hidden="true">
@@ -69,6 +82,7 @@ fbq('trackCustom', 'Lead_BreakthroughMasterclass');
 <p style="margin: 0; font-family: Archivo, sans-serif; font-stretch: 125%; font-weight: 900; font-size: 20px; letter-spacing: 0.03em; text-transform: uppercase">9th of December, 10:30AM AEST</p>
 <a href="https://www.timeanddate.com/worldclock/converter.html" target="_blank" rel="noopener" style="font-family: 'Instrument Serif', serif; font-size: 18px; color: #FF6B2B">Convert to your time zone</a>
 </div>
+<p id="bt-countdown" style="margin: 0 0 16px; text-align: center; font-family: Archivo, sans-serif; font-stretch: 125%; font-weight: 800; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase; color: #720505; background: #E4EB4E; padding: 8px 12px; border-radius: 6px"></p>
 <script async id="demio-js" type="text/javascript" src="https://cdn.demio.com/production/dashboard/demio_embed_v4.bundle.js"></script>
 <span class="demio-embed-registration-v4" data-hash="sbGkOeAmjSyZ28ut" data-api="api/v1" data-base-uri="https://my.demio.com/" data-form-width="100%" data-color="#FF6B26" data-text="YAS! COUNT ME IN!" data-form-header="Register Now" data-is-countdown-visible="false" data-is-visible-date-time="true" data-is-visible-headline="false"></span>
 <div id="demio-fallback" style="display: none; text-align: center; margin-top: 8px">
@@ -240,5 +254,17 @@ setTimeout(function(){var e=document.querySelector('.demio-embed-registration-v4
 </footer>
 
 </div>
+<script>
+(function(){
+var el=document.getElementById('bt-countdown');
+function tick(){
+var left=window.BT_END-Date.now();
+if(left<=0){document.documentElement.className+=' bt-closed';window.scrollTo(0,0);clearInterval(t);return;}
+var d=Math.floor(left/864e5),h=Math.floor(left%864e5/36e5),m=Math.floor(left%36e5/6e4),sec=Math.floor(left%6e4/1e3);
+if(el)el.textContent='Registrations close in '+(d?d+'d ':'')+h+'h '+m+'m '+sec+'s';
+}
+var t=setInterval(tick,1000);tick();
+})();
+</script>
 </body>
 </html>
